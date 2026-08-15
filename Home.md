@@ -2,6 +2,8 @@
 
 lokalt:  file:///E:/WEBB_OFFLINE/playground_js_wav/
 
+lokalt2: E:\WEBB_OFFLINE\notefreqs\
+
 
 https://aibolem.github.io/jswav/index.html
 
