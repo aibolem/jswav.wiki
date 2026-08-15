@@ -1,5 +1,7 @@
 [Welcome to the jswav wiki!](https://github.com/aibolem/jswav/wiki/Home)
 
+lokalt:  file:///E:/WEBB_OFFLINE/playground_js_wav/
+
 
 https://aibolem.github.io/jswav/index.html
 
